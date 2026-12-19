@@ -1,0 +1,31 @@
+/* Base neutra: header, footer e páginas comuns (carrinho, checkout, conta) */
+:root{--lb-brand:#5800D0;--lb-ink:#1F2328;--lb-muted:#5F666D;--lb-line:#E4E5E8;--lb-bg:#FFF}
+
+body{background:var(--lb-bg);color:var(--lb-ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+.site-main{flex:1 0 auto}
+.container{width:min(1120px,100% - 2rem);margin-inline:auto}
+a{color:var(--lb-brand)}
+a:focus-visible{outline:3px solid var(--lb-brand);outline-offset:3px}
+
+/* Header */
+.site-header{background:var(--lb-bg);border-bottom:1px solid var(--lb-line)}
+.site-header__inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.5rem 2rem;padding-block:1rem}
+.site-logo{font-size:1.25rem;font-weight:700;text-decoration:none}
+.site-nav ul,.site-footer__nav ul{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;list-style:none;margin:0;padding:0}
+.site-nav a,.site-footer__nav a{color:var(--lb-muted);text-decoration:none}
+.site-nav a:hover,.site-nav .current-menu-item>a,.site-footer__nav a:hover{color:var(--lb-brand);text-decoration:underline}
+
+/* Footer */
+.site-footer{border-top:1px solid var(--lb-line);background:#F7F7F8;font-size:.95rem}
+.site-footer__inner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 2rem;padding-block:1.75rem}
+.site-footer__copy{margin:0;color:var(--lb-muted)}
+
+/* Páginas comuns */
+article.container{padding-block:2.5rem}
+
+/* WooCommerce: botões principais */
+.woocommerce a.button,.woocommerce button.button,.wc-block-components-button.contained{background:var(--lb-brand);color:#FFF;border-radius:999px}
+
+/* Logo */
+.site-logo{display:inline-flex;align-items:center;gap:.6rem}
+.site-logo img{height:56px;width:auto}
