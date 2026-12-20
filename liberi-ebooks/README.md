@@ -3,7 +3,8 @@
 > **Status:** Em produção (lançado) · **Idioma da LP:** Inglês (público global) · **Recorte:** Demonstração estática no repositório  
 > **Base de origem:** Tema customizado PHP 8+, WordPress 6.4+, WooCommerce (checkout desabilitado na demonstração estática), em repositório **privado** de https://github.com/eadliberi/.
 
-<img src="https://github.com/esouza15/architecture-showcase/blob/main/liberi-ebooks/assets/img/preview-desktop.webp" alt="Texto alternativo">
+<img src="https://github.com/esouza15/architecture-showcase/blob/main/liberi-ebooks/assets/img/preview-desktop.webp" alt="Texto alternativo" target="_blank" rel="noopener noreferrer">
+
 **Demo interativa:** [Abrir preview via HTMLPreview](https://htmlpreview.github.io/?https://github.com/esouza15/architecture-showcase/blob/main/liberi-ebooks/index.html)
 
 Arquitetura de produto, SEO técnico, design system e engenharia front-end/WordPress para uma landing page em **inglês** voltada ao mercado global, cobrindo da pesquisa de intenção de busca ao fluxo de compra no WooCommerce.
